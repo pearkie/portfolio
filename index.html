@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FULL NAME</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<main>
+		<div class="logo">
+			<img src="https://i.ibb.co/RGdRhK8T/4.png" alt="" />
+		</div>
+
+		<p class="intro">
+			Musta? My name is
+			<span class="name-hover">
+				<em>Pearkie Veern Ceniza</em>
+				<span class="photo-review">
+					<img src="https://i.ibb.co/kgnfgnm9/profile.png" alt="" />
+				</span>
+			</span>,<br> a software developer based in Cebu, Philippines. I enjoy building things and learning new tools along the way, and I'm always open to interesting projects and collaborations.
+		</p>
+
+		<ul class="socials">
+			<li><a href="https://www.linkedin.com/in/pearkie/" target="_blank" rel="noopener">LinkedIn</a></li>
+			<li><a href="https://github.com/pearkie" target="_blank" rel="noopener">GitHub</a></li>
+			<li><a href="https://drive.google.com/file/d/1bVARrGJRBSNzWdbSzXgWhI-v-g_JwuNw/view?usp=sharing" target="_blank" rel="noopener">Resume</a></li>
+			<!-- if you want to add more, use this line of code -->
+			<!-- <li><a href="" target="_blank" rel="noopener">Resume</a></li> -->
+		</ul>
+
+		<section aria-labelledby="works-heading">
+			<h2 id="works-heading">Works</h2>
+			<ul class="list">
+				<li class="row">
+					<span class="bullet">&bull;</span>
+					<span class="year">2025–</span>
+					<span class="entry-title">
+						<a href="https://www.cybertech.ph/" target="_blank" rel="noopener">
+							CYBERTECH
+						</a>
+					</span>
+					<span class="entry-desc">wordpress development, client support, and cms/documentation upkeep</span>
+				</li>
+
+				<!-- use these lines of code to add more works -->
+				<!-- <li class="row">
+					<span class="year">2019–</span>
+					<span class="entry-title"><a href="" target="_blank" rel="noopener">JOB TITLE</a></span>
+					<span class="entry-desc">MY JOB DESC</span>
+				</li> -->
+			</ul>
+		</section>
+
+		<section aria-labelledby="projects-heading">
+			<h2 id="projects-heading">Projects</h2>
+			<ul class="list">
+				<li class="row">
+					<span class="bullet">&bull;</span>
+					<span class="year">2026</span>
+					<span class="entry-title">
+						<a href="https://github.com/pearkie/pkmnbndr" target="_blank" rel="noopener">
+							PKMNBNDR
+						</a>
+					</span>
+					<span class="entry-desc">an offline pokémon card binder, with a pack-opening/pulling mechanic</span>
+				</li>
+
+				<!-- use these lines of code to add more projects -->
+				<!-- <li class="row">
+					<span class="year">2026</span>
+					<span class="entry-title"><a href="" target="_blank" rel="noopener">PROJECT TITLE</a></span>
+					<span class="entry-desc">MY PROJ DESC</span>
+				</li> -->
+			</ul>
+		</section>
+
+		<footer>
+			&copy; <span id="year"></span> Pearkie Veern Ceniza. All Rights Reserved.
+		</footer>
+	</main>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
